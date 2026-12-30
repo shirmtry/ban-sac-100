@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="600" viewBox="0 0 512 600" role="img" aria-label="Mai Chi — Ngạc nhiên"><title>Mai Chi — Ngạc nhiên</title>
+  <defs>
+    <linearGradient id="skin-bs-028-surprised" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8b58e"/><stop offset="1" stop-color="#dfac85"/></linearGradient>
+    <linearGradient id="shirt-bs-028-surprised" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6a0c8"/><stop offset="1" stop-color="#a08ab2"/></linearGradient>
+  </defs>
+  <rect width="512" height="600" rx="0" fill="#eee7f4"/><circle cx="256" cy="260" r="191" fill="#fff" opacity=".22"/>
+  <ellipse cx="256" cy="557" rx="111" ry="15" fill="#1b2924" opacity=".09"/>
+  <path d="M211 422l-7 102 43 2 9-93 9 93 43-2-8-102Z" fill="#554160"/>
+  <path d="M205 519h40l2 23q-17 13-53 8-8-13 11-31m61 0h41l12 16q9 19-18 18l-38-8Z" fill="#faf4e8"/>
+  <path d="M196 547h48m23 0h46" stroke="#d5d4c7" stroke-width="5" stroke-linecap="round"/>
+  <path d="M192 348q-29 6-38 40l-13 54q-1 20 14 22 14 2 19-17l20-50m124-49q29 6 38 40l13 54q1 20-14 22-14 2-19-17l-20-50" fill="#dfac85"/>
+  <path d="M208 329q48-14 96 0 35 4 49 52l-32 19-12-25 3 65q-56 16-112 0l3-65-12 25-32-19q14-48 49-52Z" fill="url(#shirt-bs-028-surprised)"/>
+  
+  
+  <path d="M256 346v93M213 343l21 28 22-24 22 24 22-28" fill="none" stroke="#e7b0bf" stroke-width="5" stroke-linejoin="round"/><circle cx="265" cy="386" r="3" fill="#e7b0bf"/>
+  <path d="M235 298v33q21 28 42 0v-33Z" fill="#d7a47d"/><path d="M231 331q25 30 50 0" stroke="#e7b0bf" stroke-width="9" fill="none"/>
+  <g transform="translate(256 212) scale(0.96 1.08) translate(-256 -212)">
+    <path d="M163 191v157" stroke="#573b2e" stroke-width="37" stroke-linecap="round"/><ellipse cx="159" cy="233" rx="21" ry="18" fill="#4f3326"/><ellipse cx="167" cy="259" rx="21" ry="18" fill="#5c4033"/><ellipse cx="159" cy="285" rx="21" ry="18" fill="#4f3326"/><ellipse cx="167" cy="311" rx="21" ry="18" fill="#5c4033"/><path d="M150 340h26" stroke="#e7b0bf" stroke-width="10" stroke-linecap="round"/><path d="M349 191v157" stroke="#573b2e" stroke-width="37" stroke-linecap="round"/><ellipse cx="345" cy="233" rx="21" ry="18" fill="#4f3326"/><ellipse cx="353" cy="259" rx="21" ry="18" fill="#5c4033"/><ellipse cx="345" cy="285" rx="21" ry="18" fill="#4f3326"/><ellipse cx="353" cy="311" rx="21" ry="18" fill="#5c4033"/><path d="M336 340h26" stroke="#e7b0bf" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="151" cy="227" rx="21" ry="28" fill="#dfac85"/><ellipse cx="361" cy="227" rx="21" ry="28" fill="#dfac85"/>
+    <path d="M149 220q15-10 14 13m201-13q-15-10-14 13" fill="none" stroke="#c6936c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M150 190Q145 94 256 94Q367 94 362 190L357 251Q346 319 256 327Q166 319 155 251Z" fill="url(#skin-bs-028-surprised)"/>
+    <ellipse cx="190" cy="255" rx="22" ry="12" fill="#d5786c" opacity=".2"/><ellipse cx="322" cy="255" rx="22" ry="12" fill="#d5786c" opacity=".2"/>
+    
+    
+    <path d="M197.242 182q14-9 29 0M285.758 182q15-9 29 0" stroke="#573b2e" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="212.242" cy="218" rx="14" ry="19" fill="#fffaf4"/><ellipse cx="213.242" cy="219" rx="7.4" ry="10" fill="#30292a"/><circle cx="215.242" cy="215" r="2.6" fill="white"/><path d="M201.242 210l-4-5" stroke="#332c2c" stroke-width="3" stroke-linecap="round"/><ellipse cx="299.758" cy="218" rx="14" ry="19" fill="#fffaf4"/><ellipse cx="300.758" cy="219" rx="7.4" ry="10" fill="#30292a"/><circle cx="302.758" cy="215" r="2.6" fill="white"/><path d="M288.758 210l-4-5" stroke="#332c2c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M255 231q-9 19-4 22 7 3 14-1" fill="none" stroke="#bf8c65" stroke-width="4" stroke-linecap="round"/>
+    
+    <ellipse cx="256" cy="282" rx="13" ry="20" fill="#713e3d"/><ellipse cx="256" cy="294" rx="8" ry="4" fill="#d47b80"/>
+    
+    <path d="M148 203Q127 123 185 93Q243 59 313 91Q386 114 365 204L344 177Q337 128 298 135Q233 154 171 160L165 209Z" fill="#573b2e"/><path d="M153 168Q146 107 219 88Q260 79 301 104Q251 156 171 169Z" fill="#573b2e"/><path d="M179 138q49-34 91-32" fill="none" stroke="#674b3e" stroke-width="10" stroke-linecap="round"/>
+    
+  </g>
+  
+  </svg>

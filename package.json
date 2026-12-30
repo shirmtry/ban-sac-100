@@ -1,0 +1,21 @@
+{
+  "name": "ban-sac-100",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "assets": "node scripts/export-assets.mjs",
+    "verify": "node scripts/verify.mjs && node scripts/verify-models.mjs",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "vite": "8.4.6"
+  }
+}
