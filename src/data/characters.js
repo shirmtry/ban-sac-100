@@ -74,7 +74,7 @@ export const CHARACTERS = names.map((name, index) => {
     seed: index + 1,
   };
 });
-export const CHARACTER_BY_ID = Object.fromEntries(CHARACTERS.map(c => [c.id,c]));
+export const CHARACTER_BY_ID = Object.assign(Object.create(null),Object.fromEntries(CHARACTERS.map(c => [c.id,c])));
 export function normalize(text) {
   return text.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
 }

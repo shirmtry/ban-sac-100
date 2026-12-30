@@ -1,7 +1,7 @@
 import {test,expect} from '@playwright/test';
 
 test('100 identities are reachable; search and demographic filters intersect',async({page})=>{
-  await page.goto('/');
+  await page.goto('./');
   await expect(page.locator('#results-count')).toContainText('100');
   await expect(page.locator('.character-card')).toHaveCount(24);
   while(await page.locator('#load-more').count())await page.locator('#load-more').click();
@@ -24,7 +24,7 @@ test('100 identities are reachable; search and demographic filters intersect',as
 });
 
 test('expression and 3D gallery modes use the selected assets',async({page})=>{
-  await page.goto('/');
+  await page.goto('./');
   await page.locator('[data-expression="sad"]').click();
   await expect(page.locator('.card-art img').first()).toHaveAttribute('src',/sad.svg$/);
   await page.locator('[data-view="3d"]').click();
@@ -34,7 +34,7 @@ test('expression and 3D gallery modes use the selected assets',async({page})=>{
 });
 
 test('favorites survive reload and can filter the collection',async({page})=>{
-  await page.goto('/');
+  await page.goto('./');
   await page.locator('[data-favorite="bs-001"]').click();
   await expect(page.locator('#favorite-count')).toHaveText('1');
   await page.reload();
@@ -47,7 +47,7 @@ test('favorites survive reload and can filter the collection',async({page})=>{
 
 test('detail viewer switches expressions, rotates 3D and downloads a valid GLB',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.goto('/');
+  await page.goto('./');
   await page.locator('[data-open="bs-004"]').first().click();
   await expect(page.locator('#character-dialog')).toBeVisible();
   await expect(page.locator('#dialog-name')).toContainText('Tuệ Lâm');
@@ -71,7 +71,7 @@ test('detail viewer switches expressions, rotates 3D and downloads a valid GLB',
 
 test('direct links and mobile layout work without horizontal overflow',async({page})=>{
   await page.setViewportSize({width:390,height:844});
-  await page.goto('/#nhan-vat/bs-100');
+  await page.goto('./#nhan-vat/bs-100');
   await expect(page.locator('#dialog-name')).toContainText('Lan Chi');
   await page.keyboard.press('Escape');
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

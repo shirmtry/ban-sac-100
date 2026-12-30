@@ -10,7 +10,7 @@ const app=document.querySelector('#app');
 let favorites=new Set();
 try{favorites=new Set(JSON.parse(localStorage.getItem('ban-sac-favorites')||'[]'));}catch{}
 const state={search:'',gender:'all',age:'all',expression:'neutral',view:'2d',favorites:false,visible:24};
-let heroStage, modalStage, activeCharacter, activeExpression='neutral', modalView='2d', previousFocus, toastTimer;
+let heroStage, modalStage, activeCharacter, activeExpression='neutral', modalView='2d', previousFocus, toastTimer, modalRenderVersion=0;
 
 app.innerHTML=`
   <a class="skip-link" href="#collection">Đến bộ sưu tập</a>
@@ -97,6 +97,7 @@ async function openCharacter(id,fromHash=false) {
   document.querySelector('.close-dialog')?.focus({preventScroll:true});
 }
 async function renderModalArt() {
+  const renderVersion=++modalRenderVersion;
   const c=activeCharacter;if(!c||!dialog.open)return;
   document.querySelectorAll('[data-modal-view]').forEach(b=>{const on=b.dataset.modalView===modalView;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on);});
   document.querySelectorAll('[data-modal-expression]').forEach(b=>{const on=b.dataset.modalExpression===activeExpression;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on);});
@@ -108,7 +109,7 @@ async function renderModalArt() {
   } else {
     hint.innerHTML=`${icon('rotate')} Kéo để xoay · Cuộn để phóng to <button id="reset-camera" aria-label="Đặt lại góc nhìn">${icon('rotate')}</button>`;
     try {
-      if(!modalStage){container.innerHTML='<div class="model-loading">Đang mở thế giới 3D...</div>';const {CharacterStage}=await import('./art/stage.js');if(!dialog.open||modalView!=='3d'||activeCharacter!==c)return;container.innerHTML='';modalStage=new CharacterStage(container);}
+      if(!modalStage){container.innerHTML='<div class="model-loading">Đang mở thế giới 3D...</div>';const {CharacterStage}=await import('./art/stage.js');if(!dialog.open||modalView!=='3d'||activeCharacter!==c||renderVersion!==modalRenderVersion)return;container.innerHTML='';modalStage=new CharacterStage(container);}
       modalStage.setCharacter(c,activeExpression);
     }catch(error){container.innerHTML=`<img src="${asset(c,'3d',activeExpression)}" alt="Ảnh 3D ${c.name}"/>`;hint.textContent='ẢNH RENDER 3D · Thiết bị chưa hỗ trợ WebGL';console.warn('WebGL fallback',error.message);}
   }
